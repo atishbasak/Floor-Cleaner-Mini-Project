@@ -431,12 +431,10 @@ Distributed under the **MIT License**. See `LICENSE` for details.
 ### 👨‍💻 Author
 
 **Your Name**
-[GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-handle>)
+[GitHub](https://github.com/atishbasak) · [LinkedIn](https://linkedin.com/in/atish-basak)
 
 *If this project helped you, please ⭐ the repo!*
 
 <img src="assets/car-electronics-topview.jpg" alt="Robot car electronics" width="45%"/>
-
-**Built with ❤️, solder, and a lot of jumper wires.**
 
 </div>
