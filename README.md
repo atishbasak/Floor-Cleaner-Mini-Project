@@ -2,7 +2,7 @@
 
 <img src="assets/car-and-controller.jpg" alt="LoRa Robot Car and custom transmitter" width="92%"/>
 
-# 🚗 LoRa Remote-Controlled Robot Car
+# 🚗 LoRa Remote-Controlled Floor Cleaner Robot Car
 
 ### A home-built ESP32 robot with a custom long-range LoRa transmitter, obstacle avoidance, cliff detection and a live OLED dashboard.
 
